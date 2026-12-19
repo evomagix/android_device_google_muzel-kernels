@@ -18,3 +18,7 @@ blocklist gs-panel-common-test.ko
 
 # IOMMU
 blocklist iommu_map_benchmark.ko
+
+# Unused unit/loopback test modules
+blocklist spi-loopback-test.ko
+blocklist aoc_unit_test_dev.ko
